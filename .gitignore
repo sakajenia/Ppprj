@@ -1,0 +1,32 @@
+node_modules/
+dist/
+build/
+out/
+.DS_Store
+*.log
+.env
+.env.local
+.env.*.local
+.vite/
+.turbo/
+.pnpm-store/
+coverage/
+
+# UXP build artifacts
+*.ccx
+*.zxp
+panel/dist/
+panel/.uxp-debug/
+
+# Helper runtime
+~/AutoEditAI/
+helper/dist/
+
+# Remotion render output
+remotion/out/
+
+# IDE
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.example.json
